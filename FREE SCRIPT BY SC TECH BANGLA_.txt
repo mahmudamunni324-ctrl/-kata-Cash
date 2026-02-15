@@ -248,22 +248,22 @@
     </div>
     
     <script src="https://telegram.org/js/telegram-web-app.js"></script>
-    <script src='//libtl.com/sdk.js' data-zone='9693869' data-sdk='show_9693869'></script>
+    <script src='//libtl.com/sdk.js' data-zone='10612104' data-sdk='show_10612104'></script>
     
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const tg = window.Telegram.WebApp;
 
             // --- Configuration ---
-            const BOT_TOKEN = "YOUR_BOT_TOKEN";
+            const BOT_TOKEN = "8286737884:AAFaXjg9n-XY5FCxnS4eLRx9-fa_kXAM_uA";
             const BOT_USERNAME = "BOT_USER_NAME"; // Your bot's username
-            const ADMIN_CHAT_ID = "YOUR_TG_ID";
-            const CHANNEL_LINK = "https://t.me/BasicTouchPro";
-            const GROUP_LINK = "https://t.me/BasicTouch";
+            const ADMIN_CHAT_ID = "8382112219";
+            const CHANNEL_LINK = "https://t.me/MJAKIR1023";
+            const GROUP_LINK = "https://t.me/MJAKIR1023";
             const DAILY_AD_LIMIT = 25;
             const POINTS_PER_AD = 1;
-            const CHANNEL_JOIN_BONUS = 10;
-            const GROUP_JOIN_BONUS = 09;
+            const CHANNEL_JOIN_BONUS = 1;
+            const GROUP_JOIN_BONUS = 1;
             const MIN_WITHDRAW_POINTS = 100;
 
             // --- DOM Elements ---
@@ -371,7 +371,7 @@
                     tg.showAlert("You have reached your daily ad watch limit."); return;
                 }
                 loadingModal.style.display = 'flex';
-                show_9693869().then(() => {
+                show_10612104().then(() => {
                     userState.points += POINTS_PER_AD;
                     userState.dailyAdWatchCount++;
                     saveState();
